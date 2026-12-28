@@ -23,9 +23,9 @@ Utilitário em script único em **PowerShell** e **C# CoreAudio API** desenvolvi
 3. [Como Funciona](#-como-funciona)
 4. [Recursos Principais](#-recursos-principais)
 5. [Como Baixar e Usar](#-como-baixar-e-usar)
-6. [Dicas de Prevenção Definitiva](#-dicas-de-prevenção-definitiva)
+6. [Dicas de Prevenção Definitiva](#dicas-de-prevenção-definitiva)
 7. [Estrutura do Repositório](#-estrutura-do-repositório)
-9. [Sobre o Autor & Redes Oficiais](#-sobre-o-autor--redes-oficiais)
+8. [Sobre o Autor](#sobre-o-autor)
 
 ---
 
@@ -79,6 +79,8 @@ O script acessa a **Windows CoreAudio MMDevice API** em baixo nível:
 
 ---
 
+<a id="dicas-de-prevenção-definitiva"></a>
+
 ## 🛡️ Dicas de Prevenção Definitiva
 
 1. **Desative o sensor de gestos traseiro:**  
@@ -105,6 +107,8 @@ ROCCAT-Torch-Fix/
 
 ---
 
+
+<a id="sobre-o-autor"></a>
 
 ## 👨‍💻 Sobre o Autor
 
